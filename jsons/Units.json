@@ -13,7 +13,7 @@
     {"name": "Infantry", "unitType": "Gunpowder", "movement": 9999, "strength": 9999, "cost": 1, "requiredTech": "Replaceable Parts"},
     {"name": "Tank", "unitType": "Armored", "movement": 9999, "strength": 9999, "cost": 1, "requiredTech": "Combined Arms"},
     {"name": "Giant Death Robot", "unitType": "Armored", "movement": 9999, "strength": 9999, "cost": 1, "requiredTech": "Nuclear Fusion"},
-    {"name": "Bomber", "unitType": "Bomber", "movement": 9999, "rangedStrength": 9999, "range": 99, "cost": 1, "requiredTech": "Radar"},
+    {"name": "Bomber", "unitType": "Bomber", "movement": 9999, "strength": 9999, "rangedStrength": 9999, "range": 99, "cost": 1, "requiredTech": "Radar"},
     {"name": "Trireme", "unitType": "Melee Water", "movement": 9999, "strength": 9999, "cost": 1, "requiredTech": "Sailing"},
     {"name": "Battleship", "unitType": "Ranged Water", "movement": 9999, "strength": 9999, "rangedStrength": 9999, "range": 99, "cost": 1, "requiredTech": "Electronics"}
 ]

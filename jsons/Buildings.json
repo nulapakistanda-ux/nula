@@ -1,0 +1,27 @@
+[
+    {
+        "name": "Palace",
+        "isNationalWonder": true,
+        "cost": 0,
+        "maintenance": 0,
+        "stats": {
+            "production": 9999,
+            "science": 9999,
+            "gold": 9999,
+            "culture": 9999,
+            "faith": 9999,
+            "food": 9999,
+            "happiness": 9999
+        },
+        "uniques": [
+            "Indicates the capital city",
+            "[+9999] Strength for cities"
+        ]
+    },
+    {"name": "Monument", "cost": 1, "maintenance": 0, "stats": {"culture": 9999}},
+    {"name": "Granary", "cost": 1, "maintenance": 0, "stats": {"food": 9999}, "requiredTech": "Pottery"},
+    {"name": "Library", "cost": 1, "maintenance": 0, "stats": {"science": 9999}, "requiredTech": "Writing"},
+    {"name": "Market", "cost": 1, "maintenance": 0, "stats": {"gold": 9999}, "requiredTech": "Currency"},
+    {"name": "Shrine", "cost": 1, "maintenance": 0, "stats": {"faith": 9999}, "requiredTech": "Pottery"},
+    {"name": "Walls", "cost": 1, "maintenance": 0, "cityStrength": 9999, "cityHealth": 9999, "requiredTech": "Masonry"}
+]

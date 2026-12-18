@@ -4,6 +4,8 @@
         "isNationalWonder": true,
         "cost": 0,
         "maintenance": 0,
+        "cityStrength": 9999,
+        "cityHealth": 9999,
         "stats": {
             "production": 9999,
             "science": 9999,
@@ -14,8 +16,7 @@
             "happiness": 9999
         },
         "uniques": [
-            "Indicates the capital city",
-            "[+9999] Strength for cities"
+            "Indicates the capital city"
         ]
     },
     {"name": "Monument", "cost": 1, "maintenance": 0, "stats": {"culture": 9999}},

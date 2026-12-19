@@ -1,28 +1,58 @@
 [
-    {
-        "name": "Palace",
-        "isNationalWonder": true,
-        "cost": 0,
-        "maintenance": 0,
-        "cityStrength": 9999,
-        "cityHealth": 9999,
-        "stats": {
-            "production": 9999,
-            "science": 9999,
-            "gold": 9999,
-            "culture": 9999,
-            "faith": 9999,
-            "food": 9999,
-            "happiness": 9999
-        },
-        "uniques": [
-            "Indicates the capital city"
-        ]
-    },
-    {"name": "Monument", "cost": 1, "maintenance": 0, "stats": {"culture": 9999}},
-    {"name": "Granary", "cost": 1, "maintenance": 0, "stats": {"food": 9999}, "requiredTech": "Pottery"},
-    {"name": "Library", "cost": 1, "maintenance": 0, "stats": {"science": 9999}, "requiredTech": "Writing"},
-    {"name": "Market", "cost": 1, "maintenance": 0, "stats": {"gold": 9999}, "requiredTech": "Currency"},
-    {"name": "Shrine", "cost": 1, "maintenance": 0, "stats": {"faith": 9999}, "requiredTech": "Pottery"},
-    {"name": "Walls", "cost": 1, "maintenance": 0, "cityStrength": 9999, "cityHealth": 9999, "requiredTech": "Masonry"}
+	{
+		"name": "Infinite gold",
+		"gold": 999999,
+		"cost": 99999999999,
+		"hurryCostModifier": 99999999999,
+		"maintenance": 0
+	},
+	{
+		"name": "Cultural increase",
+		"gold": 999,
+		"culture": 50,
+		"cost": 99999999999,
+		"hurryCostModifier": 99999999999,
+		"maintenance": 0
+	},
+	{
+		"name": "Increase research speed",
+		"gold": 999,
+		"science": 30,
+		"cost": 99999999999,
+		"hurryCostModifier": 99999999999,
+		"maintenance": 0
+	},
+	{
+		"name": "Food increase",
+		"gold": 999,
+		"food": 50,
+		"cost": 99999999999,
+		"hurryCostModifier": 99999999999,
+		"maintenance": 0
+	},
+	{
+		"name": "New unit XP increase",
+		"gold": 999,
+		"xpForNewUnits": 99,
+		"cost": 99999999999,
+		"hurryCostModifier": 99999999999,
+		"maintenance": 0
+	},
+	{
+		"name": "Increased city defense",
+		"gold": 999,
+		"cityStrength": 100,
+		"cityHealth": 1000,
+		"cost": 99999999999,
+		"hurryCostModifier": 99999999999,
+		"maintenance": 0
+	},
+	{
+		"name": "Increased city production",
+		"gold": 999,
+		"production": 100,
+		"cost": 99999999999,
+		"hurryCostModifier": 99999999999,
+		"maintenance": 0
+	}
 ]

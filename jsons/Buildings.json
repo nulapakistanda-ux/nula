@@ -33,10 +33,12 @@
 	{
 		"name": "New unit XP increase",
 		"gold": 999,
-		"xpForNewUnits": 99,
 		"cost": 99999999999,
 		"hurryCostModifier": 99999999999,
-		"maintenance": 0
+		"maintenance": 0,
+		"uniques": [
+			"New [Military] units start with [999] Experience [in all cities]"
+		]
 	},
 	{
 		"name": "Increased city defense",
